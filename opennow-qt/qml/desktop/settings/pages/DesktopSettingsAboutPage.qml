@@ -19,7 +19,7 @@ Column {
             width: parent.width; paperStyle: true; showDivider: false
             leadingIcon: "qrc:/qt/qml/OpenNOW/res/brand/opennow-mark.png"
             leadingIconWidth: DesktopTokens.px(30)
-            title: "OpenNOW " + String(ShellStore.updaterState.currentVersion || qsTr("unknown"))
+            title: "Ryzen (baseado no OpenNOW) " + String(ShellStore.updaterState.currentVersion || qsTr("unknown"))
             description: String(ShellStore.updaterState.message || ShellStore.updaterState.status || qsTr("idle"))
             DesktopSettingsButton {
                 objectName: "aboutOpenUpdates"

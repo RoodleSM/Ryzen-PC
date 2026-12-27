@@ -1,0 +1,10 @@
+name: Ryzen para Windows
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    uses: ./.github/workflows/qt-build.yml
+    with:
+      channel: nightly
